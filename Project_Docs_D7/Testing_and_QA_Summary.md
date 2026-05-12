@@ -1,6 +1,6 @@
 # Testing and QA Summary
 
-**Status date:** April 29, 2026
+**Status date:** May 12, 2026
 
 This document explains *what* is tested, *how* it is tested, and *what is not covered yet*. It is the QA contract for the next developer.
 

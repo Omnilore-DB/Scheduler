@@ -1,6 +1,6 @@
 # Handoff Package Manifest
 
-**Status date:** April 29, 2026
+**Status date:** May 12, 2026
 **Project:** Omnilore Scheduler — Web-Based System
 **Team:** CSCI 401 Team 34 (Xavier Wisniewski, Derick Walker, Andrew Chang, Aiden Yan, Alex Wan)
 **Live URL:** http://scheduler.omnilore.org
@@ -20,7 +20,7 @@ This manifest enumerates everything that ships with Deliverable 7. Use it as the
 | `Setup_and_Deployment_Guide.md` | Prereqs, env vars explained, local run, build, CI, deploy walkthrough, smoke test, rollback. |
 | `Operations_Runbook.md` | Monitoring, common incidents, backup/restore, key rotation, scaling, expirations, recovery checklist. |
 | `API_and_Data_Reference.md` | Input/output file formats, scheduler-state grammar, time-slot index reference, browser localStorage keys, public Dart surface. |
-| `Testing_and_QA_Summary.md` | What's tested (21 files, 90 passing tests on the latest D7 verification run), how to run, manual QA script, known gaps. |
+| `Testing_and_QA_Summary.md` | What's tested (23 files, 148 passing tests on the latest verification run), how to run, manual QA script, known gaps. |
 | `Security_Privacy_Accessibility_UX_Notes.md` | Threat model, secrets handling, PII in exports, a11y/UX recommendations. |
 | `Backlog_Known_Issues_Roadmap.md` | Prioritized backlog (P0 handoff → P3 a11y) and known issues. |
 | `ChangeLog_and_Version_History.md` | D1–D7 history; how to tag the final release. |
@@ -63,7 +63,7 @@ Markdown is the source of truth. Each `.md` file is rendered to `.docx` via Pand
 
 | File | Status |
 | --- | --- |
-| `Team34_Omnilore_Scheduler_D7_Demo.mp4` (or stakeholder-approved link) | Pending — recording workflow in `Demo_Video_Script_and_Checklist.md`. Update README + this manifest once filmed. |
+| `Team34_Omnilore_Scheduler_D7_Demo.mp4` (or stakeholder-approved link) | Optional follow-up requested by stakeholder on 2026-05-12. The script/checklist is included and reviewed; the completed video binary/link is not currently committed. Deliver separately through a stakeholder-approved channel if available, then update README + this manifest. |
 
 ## What's in the source repository (https://github.com/Omnilore-DB/Scheduler)
 
@@ -86,7 +86,7 @@ Markdown is the source of truth. Each `.md` file is rendered to `.docx` via Pand
 A single ZIP (or top-level link) containing:
 
 1. `Project_Docs_D7/` (this folder, complete with PDFs and diagrams).
-2. `Team34_Omnilore_Scheduler_D7_Demo.mp4` (or a stakeholder-approved link, embedded in README and this manifest).
+2. `Team34_Omnilore_Scheduler_D7_Demo.mp4` (or a stakeholder-approved link, embedded in README and this manifest) if the completed video is available; otherwise the included script/checklist is the repository artifact and the video remains a non-blocking follow-up request.
 3. The repo URL: https://github.com/Omnilore-DB/Scheduler.
 4. The completed checklist (`Handoff_Checklist_and_Verification_Log.md` / `.pdf` with signatures replacing the `Pending` rows).
 

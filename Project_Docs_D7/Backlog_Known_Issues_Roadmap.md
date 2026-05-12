@@ -1,6 +1,6 @@
 # Backlog, Known Issues, and Roadmap
 
-**Status date:** April 29, 2026
+**Status date:** May 12, 2026
 
 This is the prioritized list of remaining work, framed for the next developer or maintenance team. Items are grouped by priority and each has a "Why it matters" and a "Suggested next step" so the work can be picked up without re-deriving context.
 
@@ -10,12 +10,12 @@ This is the prioritized list of remaining work, framed for the next developer or
 | --- | --- | --- | --- |
 | Stakeholder Owner/Admin on `Omnilore-DB/Scheduler` | Pending | Stakeholder + team | Stakeholder confirms admin in GitHub repo settings; team verifies. |
 | Stakeholder ownership of AWS account, EC2 instance, security group, IAM deploy user | Pending | Stakeholder + team | Stakeholder confirms billing + ownership; team rotates and hands over keys per Operations Runbook §6. |
-| Final live-URL smoke test by stakeholder | Pending | Stakeholder | Run the manual QA script in Testing_and_QA_Summary.md §5 against http://scheduler.omnilore.org. |
-| Demo video recorded and linked | Pending | Team 34 | Record per Demo_Video_Script_and_Checklist.md, save as `Team34_Omnilore_Scheduler_D7_Demo.mp4` in this folder, link from `README_QuickStart.md`. |
+| Final live-URL smoke test by stakeholder | Done | Stakeholder | Stakeholder reported on 2026-05-12 that tested items "seem fine"; keep Testing_and_QA_Summary.md §5 for future release smoke tests. |
+| Demo video recorded and linked | Optional follow-up | Team 34 | Script is reviewed and included. Stakeholder requested the completed video if available, but noted it is not a deal breaker. Deliver MP4/link separately through a stakeholder-approved channel if available. |
 | Final release tag `d7-final-handoff` | Pending | Team 34 | Tag after stakeholder approves: `git tag -a d7-final-handoff -m "Deliverable 7 final handoff" && git push origin d7-final-handoff`. |
 | Expiration table populated in Operations Runbook §10 | Pending | Stakeholder | Fill in IAM key dates, EC2 SSH key date, domain renewal date, TLS cert renewal (when added). |
 | Student credentials revoked | Pending | Stakeholder | Revoke after the stakeholder confirms they can build, deploy, and access independently. |
-| Stakeholder sign-off received | Pending | Stakeholder + team | Email cover note + this folder; request approval within 48–72 hours. |
+| Stakeholder sign-off received | Done | Stakeholder + team | Approval certified by stakeholder note on 2026-05-12; outstanding class-size Set-button behavior is tracked below. |
 
 ## Priority 1 — Operational hardening (do within 30 days post-handoff)
 
@@ -49,6 +49,7 @@ This is the prioritized list of remaining work, framed for the next developer or
 | Larger / zoomed window QA | 125%, 150% zoom; confirm no overlap and the table is still scannable. |
 | Inline file-diff helper for "inconsistent" state | When a people row references an unknown course, surface the exact diff inline rather than only in an exception message. |
 | Saved-session manager | Move from "one bundled file at a time" to a per-term archive view (still client-side; uses `localStorage` namespacing). |
+| Class-size max requires pressing Set | Stakeholder observed on 2026-05-12 that changing min/max class sizes differs from the old scheduler: max-size changes are not imposed until the user presses **Set** (min appears to take effect immediately). Workaround is easy — press **Set** after changing global or per-course class-size limits — but the next maintenance pass should either auto-apply defaults/edits as the old scheduler did or make the required **Set** action visually explicit and covered by regression tests. |
 
 ## Out of scope (intentionally not delivered)
 
@@ -65,6 +66,7 @@ This is the prioritized list of remaining work, framed for the next developer or
 | In-place SCP deploy | A failure mid-SCP can leave `/var/www/html` partially overwritten. | Re-run `deploy.yml` from the same green commit. | Operations Runbook §4, P1 above |
 | Site served over plain HTTP | No transport encryption for uploaded PII. | Add TLS (P1 above). | Security_Privacy_Accessibility_UX_Notes.md §1 |
 | AI-assisted scheduling absent | D1 listed it as optional; not delivered. | None — out of scope by stakeholder agreement. | This file, "Out of scope". |
+| Class-size max requires pressing **Set** | In class-size controls, max-size changes are not imposed until **Set** is pressed; min-size behavior appears immediate. This differs from the previous scheduler's default behavior. | Press **Set** after changing class-size defaults or per-class overrides. | P3 above; stakeholder note 2026-05-12. |
 
 ## Where to find supporting context
 
