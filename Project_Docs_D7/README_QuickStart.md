@@ -3,7 +3,7 @@
 **Project:** Omnilore Scheduling Program — Web-Based System
 **Team:** CSCI 401 Team 34 (Xavier Wisniewski, Derick Walker, Andrew Chang, Aiden Yan, Alex Wan)
 **Stakeholder:** Omnilore (lifelong-learning organization, Rancho Palos Verdes, CA)
-**Status date:** April 29, 2026
+**Status date:** May 12, 2026
 **Live URL:** http://scheduler.omnilore.org
 **Repository:** https://github.com/Omnilore-DB/Scheduler
 **Final tag (target):** `d7-final-handoff` (created after stakeholder sign-off)
@@ -72,7 +72,7 @@ open http://scheduler.omnilore.org
 | [`Setup_and_Deployment_Guide.md`](Setup_and_Deployment_Guide.md) | Prereqs, env vars, local run, build, CI, deploy walkthrough, smoke test, rollback. |
 | [`Operations_Runbook.md`](Operations_Runbook.md) | Monitoring, common incidents, backup/restore, key rotation, scaling, expirations. |
 | [`API_and_Data_Reference.md`](API_and_Data_Reference.md) | Input/output file formats, scheduler-state grammar, time-slot index map, localStorage keys, public Dart surface. |
-| [`Testing_and_QA_Summary.md`](Testing_and_QA_Summary.md) | What's tested (21 test files, 90 passing tests on the latest D7 verification run), how to run, manual QA script, known gaps. |
+| [`Testing_and_QA_Summary.md`](Testing_and_QA_Summary.md) | What's tested (23 test files, 148 passing tests on the latest verification run), how to run, manual QA script, known gaps. |
 | [`Security_Privacy_Accessibility_UX_Notes.md`](Security_Privacy_Accessibility_UX_Notes.md) | Threat model, secrets handling, PII in exports, a11y/UX recommendations. |
 | [`Backlog_Known_Issues_Roadmap.md`](Backlog_Known_Issues_Roadmap.md) | Prioritized backlog (P0 handoff → P3 a11y), known issues. |
 | [`ChangeLog_and_Version_History.md`](ChangeLog_and_Version_History.md) | D1–D7 history, semantic-version-style entries, tagging. |
@@ -84,7 +84,7 @@ open http://scheduler.omnilore.org
 
 ## Demo Video
 
-The recorded walkthrough should be saved as `Team34_Omnilore_Scheduler_D7_Demo.mp4` in `Project_Docs_D7/` and linked here once recorded. The shot-by-shot script lives in [`Demo_Video_Script_and_Checklist.md`](Demo_Video_Script_and_Checklist.md). Length target: 6 minutes (within the 4–8-minute spec).
+The shot-by-shot script lives in [`Demo_Video_Script_and_Checklist.md`](Demo_Video_Script_and_Checklist.md). The completed walkthrough video is not currently committed to the repository; if recorded, deliver it separately through a stakeholder-approved file share and add either the file `Team34_Omnilore_Scheduler_D7_Demo.mp4` or the approved link here. Length target: 6 minutes (within the 4–8-minute spec).
 
 ## Where things live
 

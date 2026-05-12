@@ -1,11 +1,13 @@
 # Demo Video Script and Checklist
 
-**Status date:** April 29, 2026
-**Target file:** `Team34_Omnilore_Scheduler_D7_Demo.mp4` (in this folder)
+**Status date:** May 12, 2026
+**Target file:** `Team34_Omnilore_Scheduler_D7_Demo.mp4` (or stakeholder-approved external link)
 **Target length:** ~6 minutes (within the spec's 4–8-minute window)
 **Recording target:** 1080p, clear voice audio, on-screen reading speed (no rapid clicking)
 
 This is a shot-by-shot script for the final demo video. Read the script with screen-share running. Times are approximate and assume a steady reading pace. The sample data are the canonical fixtures (`test/resources/course.txt`, `test/resources/people.txt`) — never use real stakeholder data.
+
+**Stakeholder note (2026-05-12):** the script was reviewed and "looks good." The completed video was requested as a nice-to-have delivery, but it is not currently committed to the repository. If a final MP4 exists, deliver it through a stakeholder-approved file share or commit/link it here after confirming file-size and privacy constraints.
 
 ---
 

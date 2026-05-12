@@ -154,7 +154,7 @@ lib/
   window_sizing/
     window_sizing.dart, window_sizing_desktop.dart, window_sizing_noop.dart
   theme.dart
-test/                             # 21 .dart test files, 90 passing tests (see Testing_and_QA_Summary.md)
+test/                             # 23 .dart test files, 148 passing tests (see Testing_and_QA_Summary.md)
 .github/workflows/
   test.yml                        # CI
   deploy.yml                      # build web → SCP to EC2

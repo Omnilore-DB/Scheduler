@@ -1,6 +1,6 @@
 # ChangeLog and Version History
 
-**Status date:** April 29, 2026
+**Status date:** May 12, 2026
 **Repository:** https://github.com/Omnilore-DB/Scheduler
 **Final tag (target):** `d7-final-handoff`
 
@@ -151,6 +151,12 @@ Following the trial-run fixes, two dedicated test files were added to provide ex
 - **`test/bundled_state_legacy_test.dart`** (27 new tests): Bug 1 regression suite. Covers the full legacy-recovery path (`CourseFile:` present, `PeopleFile:` absent, `Setting:` present), adjacent-marker edge cases, multi-line and CRLF course data, embedded-`PeopleFile:`/`Setting:` text inside course fields that must not confuse the section parser, all unrecoverable cases (still throw), full-format regression (existing bundled format not broken), and `buildBundledStateContent` edge cases including null `courseData`/`peopleData`, no-trailing-newline sources, and section ordering.
 - **`test/schedule_control_sync_test.dart`** (25 new tests): Bug 2 regression suite. Covers: `allClassScheduled()` / `scheduledTimeFor()` / `isScheduledAt()` all return "unscheduled" immediately after `Change.course`; other Change types (`people`, `drop`, `schedule`) preserve the schedule; partial-schedule invariants; `noCompute: true` path; multiple reset cycles; and the real split path via the 2015-split fixture (TED→TED1/TED2), confirming that `allClassScheduled()` is false after a split and only becomes true after re-scheduling all child courses.
 - **Suite after additions:** 23 test files, 148/148 passing. Static analysis clean.
+
+### Post-D7 documentation update — Stakeholder acceptance and follow-ups (2026-05-12)
+
+- **Stakeholder acceptance recorded:** Stakeholder reported that tested items seem fine, the documentation is well organized, and the note is sufficient to certify approval.
+- **Demo video follow-up clarified:** The demo script/checklist is in the repository and was reviewed positively. The completed video file/link is not currently committed; delivery is documented as a non-blocking follow-up if the final MP4 is available.
+- **Outstanding issue added:** Class-size max values are not imposed until the user presses **Set** in the class-size controls, while min values appear to take effect immediately. This differs from the previous scheduler's default behavior. Workaround: press **Set** after changing class-size defaults or per-class overrides. Logged in `Backlog_Known_Issues_Roadmap.md`.
 
 ## How to write a new entry
 
